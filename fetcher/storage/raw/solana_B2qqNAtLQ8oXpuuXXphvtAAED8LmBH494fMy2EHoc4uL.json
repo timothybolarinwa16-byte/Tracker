@@ -1,14 +1,5 @@
 [
   {
-    "ts": 1793387700,
-    "iso": "2026-10-30T19:15:00+00:00",
-    "new_buys": 0,
-    "new_sells": 0,
-    "new_txns": 0,
-    "priceUsd": "1.00030",
-    "source": "public_api"
-  },
-  {
     "ts": 1793401200,
     "iso": "2026-10-30T23:00:00+00:00",
     "new_buys": 0,
@@ -983,6 +974,15 @@
   {
     "ts": 1795968600,
     "iso": "2026-11-29T16:10:00+00:00",
+    "new_buys": 0,
+    "new_sells": 0,
+    "new_txns": 0,
+    "priceUsd": "1.00030",
+    "source": "public_api"
+  },
+  {
+    "ts": 1795992000,
+    "iso": "2026-11-29T22:40:00+00:00",
     "new_buys": 0,
     "new_sells": 0,
     "new_txns": 0,
