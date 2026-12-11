@@ -1,32 +1,5 @@
 [
   {
-    "ts": 1794347700,
-    "iso": "2026-11-10T21:55:00+00:00",
-    "new_buys": 0,
-    "new_sells": 0,
-    "new_txns": 0,
-    "priceUsd": "0.000002794",
-    "source": "public_api"
-  },
-  {
-    "ts": 1794361800,
-    "iso": "2026-11-11T01:50:00+00:00",
-    "new_buys": 0,
-    "new_sells": 0,
-    "new_txns": 0,
-    "priceUsd": "0.000002841",
-    "source": "public_api"
-  },
-  {
-    "ts": 1794386400,
-    "iso": "2026-11-11T08:40:00+00:00",
-    "new_buys": 0,
-    "new_sells": 0,
-    "new_txns": 0,
-    "priceUsd": "0.000002823",
-    "source": "public_api"
-  },
-  {
     "ts": 1794414900,
     "iso": "2026-11-11T16:35:00+00:00",
     "new_buys": 0,
@@ -789,6 +762,15 @@
     "new_sells": 0,
     "new_txns": 0,
     "priceUsd": "0.000001873",
+    "source": "public_api"
+  },
+  {
+    "ts": 1796987100,
+    "iso": "2026-12-11T11:05:00+00:00",
+    "new_buys": 0,
+    "new_sells": 0,
+    "new_txns": 0,
+    "priceUsd": "0.000001849",
     "source": "public_api"
   }
 ]
