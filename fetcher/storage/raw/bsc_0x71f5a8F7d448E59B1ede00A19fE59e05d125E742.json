@@ -727,5 +727,14 @@
     "new_txns": 1,
     "priceUsd": "0.7966",
     "source": "public_api"
+  },
+  {
+    "ts": 1797693000,
+    "iso": "2026-12-19T15:10:00+00:00",
+    "new_buys": 1,
+    "new_sells": 0,
+    "new_txns": 1,
+    "priceUsd": "0.7980",
+    "source": "public_api"
   }
 ]
