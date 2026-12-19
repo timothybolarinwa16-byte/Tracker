@@ -6,9 +6,9 @@
     "quoteSymbol": "USDC",
     "dexId": "raydium",
     "url": "https://dexscreener.com/solana/b2qqnatlq8oxpuuxxphvtaaed8lmbh494fmy2ehoc4ul",
-    "updated_at": "2026-12-19T19:08:43.194529+00:00"
+    "updated_at": "2026-12-19T22:10:30.217905+00:00"
   },
-  "generated_at": "2026-12-19T19:08:46.427894+00:00",
+  "generated_at": "2026-12-19T22:10:33.386172+00:00",
   "timeframes": {
     "15m": [
       {
@@ -409,6 +409,12 @@
       },
       {
         "t": "2026-12-19T19:00:00+00:00",
+        "buys": 0,
+        "sells": 0,
+        "txns": 0
+      },
+      {
+        "t": "2026-12-19T22:00:00+00:00",
         "buys": 0,
         "sells": 0,
         "txns": 0
@@ -816,6 +822,12 @@
         "buys": 0,
         "sells": 0,
         "txns": 0
+      },
+      {
+        "t": "2026-12-19T22:00:00+00:00",
+        "buys": 0,
+        "sells": 0,
+        "txns": 0
       }
     ],
     "4h": [
@@ -1217,6 +1229,12 @@
       },
       {
         "t": "2026-12-19T16:00:00+00:00",
+        "buys": 0,
+        "sells": 0,
+        "txns": 0
+      },
+      {
+        "t": "2026-12-19T20:00:00+00:00",
         "buys": 0,
         "sells": 0,
         "txns": 0
